@@ -2,6 +2,8 @@
 
 ![Luke's HackClub stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=9307&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
 
+Moving code to my own [git server](https://code.lukeh990.dev)
+
 <!--
 **lukeh990/lukeh990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
